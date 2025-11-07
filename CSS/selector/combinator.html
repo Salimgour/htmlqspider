@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section main{
+            background-color: lightblue;
+        }
+        div>p{
+            color: red;
+        }
+        div+article{
+            color: yellow;
+        }
+        article ~ div{
+             background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <section>Grandfather
+      <main>
+        <article>child 1</article>
+        <div> you
+            <p>my child</p>
+        </div>
+        <article>child 3</article>
+        <article>child 4</article>
+      </main>
+      <aside>uncle
+        <main>
+            uncle's child
+        </main>
+      </aside>
+    </section>
+</body>
+</html>
